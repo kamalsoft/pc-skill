@@ -1,0 +1,8 @@
+{
+  "name": "pc-skill",
+  "version": "1.1.0",
+  "description": "Documentation-first project planning that produces agent-ready prompts. Generates interconnected docs (REQUIREMENTS, SOLUTION-ARCHITECTURE, DELIVERY-ROADMAP, EXPERIENCE) plus a self-contained, single-shot BUILD-BRIEF.md for execution by any coding agent (Claude Code, Cursor, and more).",
+  "skills": [
+    "SKILL.md"
+  ]
+}
